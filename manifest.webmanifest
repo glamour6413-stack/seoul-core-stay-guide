@@ -1,0 +1,25 @@
+{
+  "name": "Seoul Core Stay — Guest Guidebook",
+  "short_name": "코어스테이",
+  "description": "Seoul Core Stay guest guidebook — check-in, house guide, restaurants, seasonal Seoul guide.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f6f2",
+  "theme_color": "#2f3a25",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
