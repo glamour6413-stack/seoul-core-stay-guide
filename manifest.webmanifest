@@ -1,13 +1,13 @@
 {
   "name": "Seoul Core Stay — Guest Guidebook",
   "short_name": "코어스테이",
-  "description": "Seoul Core Stay guest guidebook — check-in, house guide, restaurants, seasonal Seoul guide.",
+  "description": "Seoul Core Stay guest guidebook — welcome & countdown, app install, check-in, house guide, Korean phrases, FX, night safety, dining, Seoul guide.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f7f6f2",
-  "theme_color": "#2f3a25",
+  "background_color": "#FAF8F4",
+  "theme_color": "#242320",
   "icons": [
     {
       "src": "icon-192.png",
